@@ -20,3 +20,14 @@ Na partida, o jogador atua no combate direto e preventivo contra a dengue:
 1. Clone este repositório:
    ```bash
    git clone [https://github.com/pedroassouza/operacao-mosquito-zero.git](https://github.com/pedroassouza/operacao-mosquito-zero.git)
+   ```
+2. Acesse a pasta do projeto:
+   ```bash
+   cd operacao-mosquito-zero
+   ```
+3. Abra o **Godot 4**.
+4. Clique em **Import**, navegue até a pasta clonada e selecione o arquivo `project.godot`.
+5. Pressione **F5** (ou clique no botão de Play) para executar o jogo.
+
+## Créditos
+Projeto acadêmico desenvolvido no Itinerário Extensionista da Universidade Cruzeiro do Sul.
